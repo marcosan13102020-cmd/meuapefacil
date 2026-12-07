@@ -183,3 +183,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 .tuto figcaption span{color:var(--cinza);font-size:.95rem}
 .tutos-mais{text-align:center;margin-top:18px}
 .tutos-mais a{color:var(--verde);font-weight:700}
+/* Faixa de confiança */
+.confianca{background:var(--verde-esc);color:#fff;padding:26px 0}
+.confianca .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.confianca b{display:block;font-family:'Playfair Display',Georgia,serif;font-size:1.45rem;color:var(--ouro)}
+.confianca span{font-size:.9rem;color:#d6e4da}
+@media(max-width:820px){.confianca .wrap{grid-template-columns:1fr 1fr}}
