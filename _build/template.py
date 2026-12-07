@@ -42,7 +42,7 @@ def page(slug, title, desc, h1_crumb, body, faq=None, extra_schema=None, wa_msg=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=20261207">
 {schema_html}
 </head>
 <body>
@@ -73,7 +73,7 @@ def page(slug, title, desc, h1_crumb, body, faq=None, extra_schema=None, wa_msg=
   <p class="legal">MK CORRETOR LTDA · CNPJ 50.614.443/0001-40 · © <span id="ano">2026</span>. Valores e condições dos empreendimentos são definidos pelas construtoras e podem mudar sem aviso. Subsídio e financiamento sujeitos à aprovação da Caixa.</p>
 </div></footer>
 <a class="wa-flut" aria-label="Falar no WhatsApp" data-origem="flutuante_{slug}" data-wa="{wa_msg}">{WA_SVG}</a>
-<script src="../assets/app.js" defer></script>
+<script src="../assets/app.js?v=20261207" defer></script>
 </body>
 </html>
 """
